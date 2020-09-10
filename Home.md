@@ -1,0 +1,4 @@
+Welcome to the AI_Ethics_reading-list wiki! 
+
+This is a repository for a collection of articles and resources related to the ethical use of AI. If you would like to contribute or have any feedback, please don't hesitate to reach out! 
+
