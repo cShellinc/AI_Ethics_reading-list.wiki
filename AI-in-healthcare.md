@@ -1,6 +1,6 @@
 # Research Reports
 
-Ethical concerns around use of artificial intelligence in health care research from the perspective of patients with meningioma, caregivers and health care providers: a qualitative study
+## 1. Ethical concerns around use of artificial intelligence in health care research from the perspective of patients with meningioma, caregivers and health care providers: a qualitative study
 
 [Link to study](http://cmajopen.ca/content/8/1/E90.full) 
 
