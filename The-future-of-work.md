@@ -1,6 +1,6 @@
 # Articles
 
-1. Where machines could replace humans—and where they can’t (yet) - McKinsey
+## 1. Where machines could replace humans—and where they can’t (yet) - McKinsey
 
 "The majority of the benefits may come not from reducing labor costs but from raising productivity through fewer errors, higher output, and improved quality, safety, and speed."
 
