@@ -4,4 +4,5 @@ This is a repository for a collection of articles and resources related to the e
 
 Topics included:
 * [AI use in healthcare settings](https://github.com/cShellinc/AI_Ethics_reading-list/wiki/AI-in-healthcare)
+* [The future of work](https://github.com/cShellinc/AI_Ethics_reading-list/wiki/the-future-of-work)
 
